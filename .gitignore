@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pkl
+*.json
+!vercel.json
+data/
+.env
