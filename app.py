@@ -67,7 +67,7 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 # ============================================================
 # 🔑 API KEY CONFIGURATION (নিজের কী এখানে বসান বা ENV-এ দিন)
 # ============================================================
-KEY_LIKE1 = os.environ.get("KEY_LIKE1", "LIKE API KEY HERE !")
+KEY_LIKE1 = os.environ.get("KEY_LIKE1", "mtx")
 
 # ============================================================
 # ⚡ SAFE CONCURRENCY & RATE-LIMIT TUNING (Guest Account Safe)
